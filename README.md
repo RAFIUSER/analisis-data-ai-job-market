@@ -1,6 +1,8 @@
-# Judul Proyek
+# Analisis Tingkat Adopsi AI Antar-Negara Sepanjang Tahun 2024–2025 Berdasarkan Tren Permintaan Pasar Kerja Global
 
-Analisis Tingkat Adopsi AI Antar-Negara Sepanjang Tahun 2024–2025 Berdasarkan Tren Permintaan Pasar Kerja Global
+Proyek Akhir Mata Kuliah Praktikum Analisis Data - Manajemen Informatika - Politeknik Negeri Sriwijaya
+
+Kgs. M. Rafiussyakban - 5 MIB 
 
 ## Pertanyaan Analisis
 
