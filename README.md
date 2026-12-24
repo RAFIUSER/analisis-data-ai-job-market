@@ -2,7 +2,9 @@
 
 Proyek Akhir Mata Kuliah Praktikum Analisis Data - Manajemen Informatika - Politeknik Negeri Sriwijaya
 
-Kgs. M. Rafiussyakban - 5 MIB 
+Kgs. M. Rafiussyakban - 5 MIB
+
+Repo Github: https://github.com/RAFIUSER/analisis-data-ai-job-market
 
 ## Pertanyaan Analisis
 
@@ -24,7 +26,7 @@ Dimensi data sebaiknya ditambah 1 kolom lagi yang mencakup klasifikasi standaria
 
 Dalam pengerjaan proyek ini, asisten AI (Gemini) digunakan sebagai alat bantu pendukung dengan cakupan peran sebagai berikut:
 
-* **Format dan Parafrase Teks:** Membantu merapikan struktur penulisan Markdown, menjaga konsistensi tata bahasa, serta melakukan parafrase kalimat pada dokumentasi (`README.md`), interpretasi temuan visualisasi, dan penyusunan redaksi `memo_rekomendasi.md` agar ringkas dan mudah dibaca.
-* **Desain Tampilan Dashboard:** Membantu merancang tata letak (*layout grid*), hierarki informasi, pemilihan palet warna yang konsisten, tipografi, serta penataan gaya CSS pada antarmuka `dashboard_062440833252.html` sehingga grafik dan indikator KPI dapat dipahami dengan jelas.
+- **Format dan Parafrase Teks:** Membantu merapikan struktur penulisan Markdown, menjaga konsistensi tata bahasa, serta melakukan parafrase kalimat pada dokumentasi (`README.md`), interpretasi temuan visualisasi, dan penyusunan redaksi `memo_rekomendasi.md` agar ringkas dan mudah dibaca.
+- **Desain Tampilan Dashboard:** Membantu merancang tata letak (_layout grid_), hierarki informasi, pemilihan palet warna yang konsisten, tipografi, serta penataan gaya CSS pada antarmuka `dashboard_062440833252.html` sehingga grafik dan indikator KPI dapat dipahami dengan jelas.
 
 Seluruh verifikasi angka dari basis data `project_062440833252.db`, penarikan kesimpulan analisis, serta pemahaman atas setiap bagian kode tetap menjadi tanggung jawab penulis untuk dijelaskan saat sesi tanya jawab.
